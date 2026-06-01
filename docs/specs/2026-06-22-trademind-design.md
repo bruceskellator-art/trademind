@@ -1,7 +1,11 @@
 # TradeMind — Design Specification
 
+> ⚠️ **SUPERSEDED.** This is the original quick spec. The authoritative design is now
+> [`2026-06-25-trademind-comprehensive-spec.md`](./2026-06-25-trademind-comprehensive-spec.md).
+> Kept for history.
+
 **Date:** 2026-06-22
-**Status:** Draft v1
+**Status:** Superseded by v2 (2026-06-25)
 **Author:** Bruce Ong
 
 ---
