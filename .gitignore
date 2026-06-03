@@ -32,3 +32,13 @@ data/
 
 # Logs
 *.log
+
+# TradeMind runtime
+.data/
+playwright-report/
+test-results/
+coverage/
+
+# Agent/build artifacts
+.claude/
+tsconfig.tsbuildinfo
